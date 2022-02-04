@@ -1,3 +1,3 @@
 # Welcome to the react-bot command guide.
 
-### Moderation
+### [moderation](https://github.com/rm20killer/react-bot/wiki/Moderation)
