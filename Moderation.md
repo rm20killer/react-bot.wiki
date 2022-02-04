@@ -15,7 +15,7 @@ the ban command takes 3 arguments, the user, a reason, and a special function. I
 
 `*ban 792035244165300224 being mean -ac` _(ban but not dm and clear messages)_
 
-`*ban 312244116719140867 being too cool -a` _(ban but not dm)_
+`*ban 312244116719140867 being too cool -a` _(ban but does not dm)_
 
 `*ban 227490301688676354 admin abuse -c` _(ban and clear messages)_
 
