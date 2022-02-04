@@ -1,0 +1,42 @@
+## ban
+the ban command takes 3 arguments, the user, a reason, and a special function. It will dm the user if you don't say not to dm them
+
+`*ban [@user] <reason> <function>`
+
+### Functions:
+-a
+> anonymous, does not dm the user that they have been banned
+
+-c (still not need to add)
+>c will clear [enter number here] messages sent by that user and save them in a transcript which will be sent in the log channel.
+
+
+### examples:
+
+`*ban 792035244165300224 being mean -ac` _(ban but not dm and clear messages)_
+
+`*ban 312244116719140867 being too cool -a` _(ban but not dm)_
+
+`*ban 227490301688676354 admin abuse -c` _(ban and clear messages)_
+
+`*ban 159985870458322944 supporting NFTs` _(bans and dm the user)_
+
+
+## unban
+the unban command takes 2 arguments, the user, and a reason
+
+`*unban [@user] <reason>`
+
+### examples:
+
+`*unabn 144567396835917824 not sure why riz was banned so unabanning` _(just bans)_
+
+### kick
+the kick command takes 2 arguments, the user, and a reason
+
+`*kick [@user] <reason>`
+
+### examples:
+
+`*kick 159985870458322944 being a bad bot` 
+
