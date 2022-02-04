@@ -31,7 +31,7 @@ the unban command takes 2 arguments, the user, and a reason
 
 `*unabn 144567396835917824 not sure why riz was banned so unabanning` _(just bans)_
 
-### kick
+## kick
 the kick command takes 2 arguments, the user, and a reason
 
 `*kick [@user] <reason>`
