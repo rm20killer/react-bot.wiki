@@ -11,8 +11,8 @@ the ban command takes 3 arguments, the user, a reason, and a special function. I
 -a
 > anonymous, does not dm the user that they have been banned
 
--c (still not need to add)
->c will clear [enter number here] messages sent by that user and save them in a transcript which will be sent in the log channel.
+-c 
+>clear, will search 100 messages in the chat you banning in, it will delete any messages that are sent by that user and save them in a transcript which will be sent in the log channel with the ban log.
 
 
 ### examples:
