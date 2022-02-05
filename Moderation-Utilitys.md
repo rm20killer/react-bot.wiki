@@ -12,7 +12,7 @@ Check account age for a user.
 `*add 792035244165300224`
 
 ## transcript 
-Check account age for a user.
+creates a transcript of the last 100 messages. (transcript don't show images yet)
 
 `*transcript`
 
