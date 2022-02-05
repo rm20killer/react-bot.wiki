@@ -45,7 +45,7 @@ the kick command takes 2 arguments, the user, and a reason
 `*kick 159985870458322944 being a bad bot` 
 
 ## clear
-mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. 
+mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. It will also supply a transcript (transcript don't show images yet)
 
 `*clear [amount] <@user>`
 
