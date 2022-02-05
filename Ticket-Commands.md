@@ -26,7 +26,7 @@ Remove a user from the ticket.
 `*remove 792035244165300224`
 
 ## close 
-Automatically transcript and close the ticket.
+Automatically transcript and close the ticket. Will send the transcript in logs.
 
 `*close [reason]`
 
