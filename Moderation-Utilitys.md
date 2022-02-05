@@ -9,7 +9,7 @@ Check account age for a user.
 
 `*age @DeadSpark`
 
-`*add 792035244165300224`
+`*age 792035244165300224`
 
 ## transcript 
 creates a transcript of the last 100 messages. (transcript don't show images yet)
