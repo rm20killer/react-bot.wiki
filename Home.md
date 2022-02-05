@@ -1,4 +1,4 @@
-# Welcome to the react-bot command guide.
+# Welcome to react-bot command guide.
 
 ### - [Moderation](https://github.com/rm20killer/react-bot/wiki/Moderation) (Not ready for use)
 
