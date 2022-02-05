@@ -1,3 +1,5 @@
+# WORK IN PROGRESS / NOT READY FOR USE
+
 ## The following section covers commands and examples for moderation
 
 ## ban (Mod only)
