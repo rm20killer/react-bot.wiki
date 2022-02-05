@@ -19,3 +19,34 @@ Check account age for a user.
 ### Example:
 
 `*transcript`
+
+## dm
+dm a user
+
+`*dm <@user> <message>`
+
+### Example:
+
+`*dm @rm20#2000 hi`
+
+`*dm 792035244165300224 you mean`
+
+## dmrules
+dm the rules to an user
+
+`*dmrules <@user>`
+
+### Example:
+
+`*dmrules @rm20#2000`
+
+`*dmrules 792035244165300224`
+
+## say
+repeats what you said
+
+`*say <message>`
+
+### Example:
+
+`*say hi`
