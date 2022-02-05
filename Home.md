@@ -2,4 +2,6 @@
 
 ### - [Moderation](https://github.com/rm20killer/react-bot/wiki/Moderation)
 
+### - [Moderation Utilitys](https://github.com/rm20killer/react-bot/wiki/Moderation-Utilitys)
+
 ### - [Ticket Commands](https://github.com/rm20killer/react-bot/wiki/Ticket-Commands)
