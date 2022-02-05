@@ -38,11 +38,18 @@ the unban command takes 2 arguments, the user, and a reason
 ## kick
 the kick command takes 2 arguments, the user, and a reason
 
-`*kick [@user] <reason>`
+`*kick [@user] <reason> <function>`
+
+### Functions:
+-a
+> anonymous, does not dm the user that they have been banned
+
 
 ### examples:
 
 `*kick 159985870458322944 being a bad bot` 
+
+`*kick 312244116719140867 -a` _(ban but does not dm)_
 
 ## clear
 mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. It will also supply a transcript (transcript don't show images yet)
