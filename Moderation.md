@@ -44,3 +44,14 @@ the kick command takes 2 arguments, the user, and a reason
 
 `*kick 159985870458322944 being a bad bot` 
 
+## clear
+mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. 
+
+`*clear [amount] <@user>`
+
+### examples:
+
+`*clear 99` _(delete 99 messages)_
+
+`*clear 100 774604852754907156` _(checks 100 messages and than delete message if it been sent by that user)_
+
