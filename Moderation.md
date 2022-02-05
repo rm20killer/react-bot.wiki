@@ -1,6 +1,6 @@
 ## The following section covers commands and examples for moderation
 
-## ban
+## ban (Mod only)
 the ban command takes 3 arguments, the user, a reason, and a special function. It will dm the user if you don't say not to dm them
 
 `*ban [@user] <reason> <function>`
@@ -24,7 +24,7 @@ the ban command takes 3 arguments, the user, a reason, and a special function. I
 `*ban 159985870458322944 supporting NFTs` _(bans and dm the user)_
 
 
-## unban
+## unban (Mod only)
 the unban command takes 2 arguments, the user, and a reason
 
 `*unban [@user] <reason>`
