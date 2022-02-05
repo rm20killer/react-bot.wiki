@@ -1,3 +1,5 @@
+## The following section covers commands and examples for moderation
+
 ## ban
 the ban command takes 3 arguments, the user, a reason, and a special function. It will dm the user if you don't say not to dm them
 
