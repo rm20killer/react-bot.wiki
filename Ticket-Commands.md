@@ -1,4 +1,4 @@
-### The following section covers the list and examples of commands used for ticket management.
+## The following section covers the list and examples of commands used for ticket management.
 
 **Note: These commands can only be executed in the ticket channel and nowhere outside tickets.**
 ***
