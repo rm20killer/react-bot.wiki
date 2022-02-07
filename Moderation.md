@@ -2,7 +2,7 @@
 
 ## The following section covers commands and examples for moderation
 
-## `*ban [@user] <reason> <function>` (Mod only)
+## `*ban <@user> [reason] [function]` (Mod only)
 the ban command takes 3 arguments, the user, a reason, and a special function. It will dm the user if you don't say not to dm them
 
 ### Functions:
@@ -25,7 +25,7 @@ the ban command takes 3 arguments, the user, a reason, and a special function. I
 
 ***
 
-## `*unban [@user] <reason>` (Mod only)
+## `*unban <@user> [reason]` (Mod only)
 the unban command takes 2 arguments, the user, and a reason
 
 ### examples:
@@ -35,7 +35,7 @@ the unban command takes 2 arguments, the user, and a reason
 
 ***
 
-## `*kick [@user] <reason> <function>`
+## `*kick <@user> [reason] [function]`
 the kick command takes 2 arguments, the user, and a reason
 
 ### Functions:
@@ -52,7 +52,7 @@ the kick command takes 2 arguments, the user, and a reason
 
 ***
 
-## `*warn [@user] <reason> <function>`
+## `*warn <@user> [reason] [function]`
 warn a user
 
 ### Functions:
@@ -68,7 +68,7 @@ warn a user
 
 ***
 
-## `*infractions [@user] <warn ID>`
+## `*infractions <@user> [warn ID]`
 get last 10 warn and total number of warns
 
 ### examples:
@@ -80,7 +80,7 @@ get last 10 warn and total number of warns
 
 ***
 
-## `*clear [amount] <@user>`
+## `*clear <amount> [@user]`
 mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. It will also supply a transcript (transcript don't show images yet)
 
 ### examples:
@@ -92,7 +92,7 @@ mass deletes messages. Max deletion is 100 per command but if you input a user i
 
 ***
 
-## `*clearinfractions [@user] [warnId || function]` (mod only)
+## `*clearinfractions <@user> <warnId || function>` (mod only)
 
 ### Functions:
 -a
