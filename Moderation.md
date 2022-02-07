@@ -51,6 +51,33 @@ the kick command takes 2 arguments, the user, and a reason
 
 `*kick 312244116719140867 -a` _(kick but does not dm)_
 
+## warn
+warn a user
+
+`*warn [@user] <reason> <function>`
+
+### Functions:
+-a
+> anonymous, does not dm the user that they have been banned
+
+### examples:
+
+`*warn  774604852754907156 random reason`
+
+`*warn  774604852754907156 random reason -a` _(Does not dm them)_
+
+## infractions
+get last 10 warn and total number of warns
+
+`*infractions [@user] <warn ID>`
+
+
+### examples:
+
+`*infractions 774604852754907156`
+
+`*infractions 774604852754907156 0` _(get oldest warn)_
+
 ## clear
 mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. It will also supply a transcript (transcript don't show images yet)
 
@@ -62,3 +89,12 @@ mass deletes messages. Max deletion is 100 per command but if you input a user i
 
 `*clear 100 774604852754907156` _(checks 100 messages and than delete message if it been sent by that user)_
 
+## clearinfractions (mod only)
+
+`*clearinfractions [@user] [warnId || -a]`
+
+### examples:
+
+`*clearinfractions 774604852754907156 0` _(removes oldest warning)_
+
+`*clearinfractions 774604852754907156 -a` _(removes all warnings)_
