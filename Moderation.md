@@ -35,7 +35,7 @@ the unban command takes 2 arguments, the user, and a reason
 
 ***
 
-## kick `*kick [@user] <reason> <function>`
+## `*kick [@user] <reason> <function>`
 the kick command takes 2 arguments, the user, and a reason
 
 ### Functions:
