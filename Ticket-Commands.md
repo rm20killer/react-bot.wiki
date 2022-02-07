@@ -3,10 +3,8 @@
 **Note: These commands can only be executed in the ticket channel and nowhere outside tickets.**
 ***
 
-## add
+## `*add <@user>`
 Adds a user to the ticket.
-
-`*add <@user>`
 
 ### Example:
 
@@ -14,10 +12,10 @@ Adds a user to the ticket.
 
 `*add 792035244165300224`
 
-## remove
-Remove a user from the ticket.
+***
 
-`*remove <@user>`
+## `*remove <@user>`
+Remove a user from the ticket.
 
 ### Example:
 
@@ -25,10 +23,10 @@ Remove a user from the ticket.
 
 `*remove 792035244165300224`
 
-## close 
-Automatically transcript and close the ticket. Will send the transcript in logs.
+***
 
-`*close [reason]`
+## `*close [reason]`
+Automatically transcript and close the ticket. Will send the transcript in logs.
 
 ### Example:
 
@@ -36,10 +34,10 @@ Automatically transcript and close the ticket. Will send the transcript in logs.
 
 `*close sticky ticket` _(Close with reason "sticky ticket")_
 
-## rename
-Rename the ticket channel name to the new name supplied as a String parameter.
+***
 
-`*rename <new name>`
+## `*rename <new name>`
+Rename the ticket channel name to the new name supplied as a String parameter.
 
 ### Example:
 
