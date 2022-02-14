@@ -30,7 +30,7 @@ the unban command takes 2 arguments, the user, and a reason
 
 ### examples:
 
-`*unabn 144567396835917824 not sure why riz was banned so unabanning` _(just bans)_
+`*unabn 144567396835917824 not sure why riz was banned so unabanning` _(just unbans)_
 
 
 ***
@@ -79,6 +79,14 @@ get last 10 warn and total number of warns
 
 
 ***
+
+## `*mute <@user> [time] [reason]`
+
+### examples:
+
+`*mute 774604852754907156 1h reason` _(mutes for 1 hour for "reason")_
+
+`*mute 774604852754907156 reason` _(perm muetes for "reason")_
 
 ## `*clear <amount> [@user]`
 mass deletes messages. Max deletion is 100 per command but if you input a user it will only search 100 messages and from those 100 messages will only delete messages sent by that user. It will also supply a transcript (transcript don't show images yet)
