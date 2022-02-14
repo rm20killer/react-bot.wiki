@@ -82,9 +82,23 @@ get last 10 warn and total number of warns
 
 ## `*mute <@user> [time] [reason]`
 
-### examples:
+### Time
+
+<number><timeframe>
+
+s - secounds
+
+m - minutes
+
+h - Hours
+
+d - days
+
+### Examples:
 
 `*mute 774604852754907156 1h reason` _(mutes for 1 hour for "reason")_
+
+`*mute 774604852754907156 1d reason` _(mutes for 1 day for "reason")_
 
 `*mute 774604852754907156 reason` _(perm muetes for "reason")_
 
