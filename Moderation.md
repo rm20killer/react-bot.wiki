@@ -2,8 +2,20 @@
 
 ## The following section covers commands and examples for moderation
 
-## `*ban <@user> [reason] [function]` (Mod only)
+## `*ban <@user> [time] [reason] [function]` (Mod only)
 the ban command takes 3 arguments, the user, a reason, and a special function. It will dm the user if you don't say not to dm them
+
+### Time
+
+<number><timeframe>
+
+s - secounds
+
+m - minutes
+
+h - Hours
+
+d - days
 
 ### Functions:
 -a
@@ -81,6 +93,7 @@ get last 10 warn and total number of warns
 ***
 
 ## `*mute <@user> [time] [reason]`
+Mutes a user
 
 ### Time
 
@@ -115,6 +128,7 @@ mass deletes messages. Max deletion is 100 per command but if you input a user i
 ***
 
 ## `*clearinfractions <@user> <warnId || function>` (mod only)
+clear warnings
 
 ### Functions:
 -a
